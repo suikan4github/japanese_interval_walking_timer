@@ -129,6 +129,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       key: const Key('lapProgress'),
                       value: timer.progress,
                       strokeWidth: 14,
+                      color: Theme.of(context).colorScheme.onPrimaryContainer,
                       // Distinct from the screen background under any scheme,
                       // including system (wallpaper) colors.
                       backgroundColor: Theme.of(
